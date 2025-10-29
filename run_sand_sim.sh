@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # Create build dir for bin objs
 mkdir -p build && cd build
 
