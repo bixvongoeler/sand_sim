@@ -2,7 +2,7 @@
 
 A 2D particle simulation built with `C++` and `Raylib` that models the behavior of different elements like sand, water, stone, and gas (smoke) in a grid-based environment.
 
-[doc/showcase.mp4](doc/showcase.mp4)
+https://github.com/user-attachments/assets/18c7491f-1e65-41e8-a674-2a39cb251013
 
 ## Overview
 
